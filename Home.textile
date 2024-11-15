@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/ffd4f8e6-eb4c-44e7-9cad-fac3f4adeec9)
+
 #include <iostream>
 using namespace std;
 //function declaration
